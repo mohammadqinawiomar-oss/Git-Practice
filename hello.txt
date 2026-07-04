@@ -1,2 +1,3 @@
-Hello Git!
+Hello Git World!
 This is my second version.
+Git is becoming easier to understand.
